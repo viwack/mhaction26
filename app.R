@@ -38,7 +38,7 @@ lara_df$`Senate district` <- as.integer(lara_df$`Senate district`)
 mhvillage_simple <- read_xlsx("mi_parks from MHVillage 2-5-25.xlsx") #Delete the Columns in MHVillageDec7_Legislative1.csv (If I keep old, this would be same)
 mhvillage_simple$`Number of Sites` <- as.integer(mhvillage_simple$`Number of Sites`)
 
-lara_simple <- read_csv("LARA_simple.csv") 
+lara_simple <- read_csv("LARA_simple.csv") z
 lara_simple$County <- str_to_title(lara_simple$County)
 
 #Obtains information so that we can look at county MHC counts
